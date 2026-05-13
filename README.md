@@ -1,16 +1,80 @@
-## Hi there 👋
+<!-- Perfil README: LucasSufredini -->
 
-<!--
-**LucasSufredini/LucasSufredini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Olá, eu sou o Lucas! 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 **Ciência da Computação @ UFSCar**
+
+---
+
+### Vamos trocar uma ideia?
+
+<a href="mailto:SEU_EMAIL">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="SEU_LINKEDIN">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/LucasSufredini">
+  <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## 🧰 Toolkit
+
+<table>
+  <tr>
+    <td valign="top" width="33%">
+      <h3 align="center">Backend</h3>
+      <div align="center">
+        <img src="https://skillicons.dev/icons?i=java,spring,cs&perline=3" />
+      </div>
+    </td>
+    <td valign="top" width="33%">
+      <h3 align="center">Frontend</h3>
+      <div align="center">
+        <img src="https://skillicons.dev/icons?i=react,tailwind,ts&perline=3" />
+      </div>
+    </td>
+    <td valign="top" width="33%">
+      <h3 align="center">Databases</h3>
+      <div align="center">
+        <img src="https://skillicons.dev/icons?i=postgres,mysql&perline=3" />
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="33%">
+      <h3 align="center">Systems</h3>
+      <div align="center">
+        <img src="https://skillicons.dev/icons?i=linux,windows&perline=3" />
+      </div>
+    </td>
+    <td valign="top" width="33%">
+      <h3 align="center">Infra & Redes</h3>
+      <div align="center">
+        <img src="https://skillicons.dev/icons?i=raspberrypi&perline=3" />
+      </div>
+    </td>
+    <td valign="top" width="33%">
+      <h3 align="center">Baixo nível</h3>
+      <div align="center">
+        <img src="https://skillicons.dev/icons?i=c,cpp&perline=3" />
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="33%">
+      <h3 align="center">Tools e scripts</h3>
+      <div align="center">
+        <img src="https://skillicons.dev/icons?i=vscode,docker,git,githubactions,postman&perline=5" />
+      </div>
+    </td>
+    <td valign="top" width="33%"></td>
+    <td valign="top" width="33%"></td>
+  </tr>
+</table>
